@@ -121,11 +121,6 @@
     addEventListener("keydown", (e) => { keys[e.key] = true; });
     addEventListener("keyup",   (e) => { keys[e.key] = false; });
 
-    // TODO(student) (c): pointer drag. On pointerdown, start dragging, remember
-    // the pointer position, and call canvas.setPointerCapture(e.pointerId). On
-    // pointermove, while dragging, add the change in x and y (times a small
-    // factor) to angleY and angleX. On pointerup, stop dragging. Add
-    // touch-action: none to the canvas CSS so touch drags do not scroll.
     let dragging = false, lastX = 0, lastY = 0;
     canvas.addEventListener("pointerdown", (e) => {
         dragging = true; lastX = e.clientX; lastY = e.clientY;
