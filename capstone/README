@@ -11,6 +11,9 @@ TECHNIQUES USED:
 -Week 13
 -Week 9
 
+NEAT TECHNICAL ELEMENT:
+I configured makeCube() to take parameters instead of making new functions for each object in the scene.
+
 WHAT I WOULD HAVE DONE WITH MORE TIME:
 -Checkerboard floor with proper UVs
 -Animated lights in the render loop (like a helicopter light)
