@@ -1,0 +1,16 @@
+Capstone - Cube in a box
+This project represented WebGL2 movement and rendering with basic controls. Users are able to control a cube inside of a larger cube with collisions.
+
+CONTROLS:
+Arrow keys = forward, back, left, right
+Q = up
+E = down
+
+TECHNIQUES USED:
+-Week 12
+-Week 13
+-Week 9
+
+WHAT I WOULD HAVE DONE WITH MORE TIME:
+-Checkerboard floor with proper UVs
+-Animated lights in the render loop (like a helicopter light)
